@@ -14,4 +14,10 @@ It is minimal and hence fast and asynchronous. For better session management.
 - Session management.
 
 ### **API**
-Exposed api calls to the application
+Exposed API calls to the application
+
+### **Data Flow**
+Both entities, "Application" and "Database" communicate using JSON RPC channel making Wrudy
+easier to use with any technologies.
+
+![Wrudy Data Flow](https://raw.githubusercontent.com/sanket143/notes/master/assets/Wrurdy%20Data-Flow.png)
