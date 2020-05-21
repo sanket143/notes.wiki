@@ -21,3 +21,18 @@ Both entities, "Application" and "Database" communicate using JSON RPC channel m
 easier to use with any technologies.
 
 ![Wrudy Data Flow](https://raw.githubusercontent.com/sanket143/notes/master/assets/Wrurdy%20Data-Flow.png)
+
+### **Tokio**
+Tokio is the fusion of _mio_ and _futures_.
+_mio_: cross-platform asnyc I/O
+
+- Futures powered by TCP/UDP/...
+- Works on all major platforms, because built on top of mio
+- Implementation of an event loop
+
+### **Futures**
+- Traits for one value (Future), may values (Stream), or 
+pushing value (Sink)
+- "oneshot channels" - computing an in-memory value asnychrnously
+- "mpsc channels" - like `std::sync::mpsc`
+- Integration with crates such as rayon
