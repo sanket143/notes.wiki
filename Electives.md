@@ -49,6 +49,6 @@
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
 | HM333         | Human Behaviour Management | 3.00 |
-| HM334         | Art: Ideas and Perspectives |   3.00 |
+| HM334         | **Art: Ideas and Perspectives** |   3.00 |
 | HM484         | **Modern European Philosophy** |    3.00 |
-| HM487         | **Technology and Economy** |    3.00 |
+| HM487         | Technology and Economy |    3.00 |
