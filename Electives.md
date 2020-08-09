@@ -18,8 +18,8 @@
 
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
-| IE401         | **Control System** | 4.00 |
-| IE403         | **Human Computer Interaction** |   4.00 |
+| IE401         | Control System | 4.00 |
+| IE403         | `Human Computer Interaction` |   4.00 |
 | IE402         | Optimization |    4.00 |
 
 
