@@ -4,15 +4,15 @@
 | ------------- |:-------------| -----:|
 | EL433         | Introduction to MEMS | 4.00 |
 | EL421         | Introduction to VLSI Circuits      |   4.00 |
-| EL453         | **Nanoelectronics**    |    3.00 |
+| EL453         | `Nanoelectronics`    |    3.00 |
 
 ### Slot 2
 
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
-| SC461         | **Introduction to Coding Theory and Applications** | 3.00 |
-| SC435         | **Introduction to Complex Network**     |   3.00 |
-| SC322         | Introduction to Graph Theory      |    3.00 |
+| SC461         | Introduction to Coding Theory and Applications | 3.00 |
+| SC435         | Introduction to Complex Network     |   3.00 |
+| SC322         | `Introduction to Graph Theory`      |    3.00 |
 
 ### Slot 3
 
