@@ -27,9 +27,9 @@
 
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
-| IE404         | **Digital Image Processing** | 4.00 |
+| IE404         | `Digital Image Processing` | 4.00 |
 | IE406         | Machine Learning |   4.00 |
-| CT476         | **Microwave Engineering** |    4.00 |
+| CT476         | Microwave Engineering |    4.00 |
 | CT314         | Statistical Communication |    4.00 |
 
 
