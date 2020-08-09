@@ -19,7 +19,7 @@
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
 | IE401         | Control System | 4.00 |
-| IE403         | `Human Computer Interaction` |   4.00 |
+| IE403         | Human Computer Interaction |   4.00 |
 | IE402         | Optimization |    4.00 |
 
 
@@ -37,11 +37,11 @@
 
 | Course Code   | Course Name           | Credits  |
 | ------------- |:-------------| -----:|
-| IT486         | **Block Chains and Crpytocurrencies** | 3.00 |
+| IT486         | Block Chains and Crpytocurrencies | 3.00 |
 | IT468         | Natural Computing |   3.00 |
 | IT412         | Natural Language Processing |    4.00 |
 | IT416         | Topics in Deep Learning |    4.00 |
-| IT410         | **Web Data Management** |    3.00 |
+| IT410         | `Web Data Management` |    3.00 |
 
 
 ### Slot 6
